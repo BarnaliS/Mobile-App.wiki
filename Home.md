@@ -12,11 +12,13 @@ ionic: on top of cordova-it will give the framework to develop, build and deploy
 hooks: befor build, to peform some task
 plateform: windows, ios etc
 res: for icons
-www: 
+www: Code to be added here
 npm: package manager
 splash screens: cordova default screens
 C:\Users\BSarmah\Desktop\softwareSkill\Mobile App Development\Android Project Code\MobileApp\GeoApp: this is the root folder and everything has to be perfomred from root 
-cordova platform add browser
-cordova serve
 C:\Users\BSarmah\Desktop\softwareSkill\Mobile App Development\Android Project Code\MobileApp\GeoApp\platforms\browser\www
 http://localhost:8000/browser/www/
+cordova -v - to see the cordova version
+cordova create geoApp
+cordova platform add browser
+cordova serve
